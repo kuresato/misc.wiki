@@ -42,3 +42,7 @@ devstack を取得
 
     git clone https://github.com/openstack-dev/devstack.git
 
+Devstack入門を参考にlocal.confファイルを作成する。
+https://github.com/rafiror/openstack/wiki/Devstack%E5%85%A5%E9%96%80
+
+
