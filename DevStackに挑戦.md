@@ -35,8 +35,10 @@ VirtualBoxにUbunutu14.04 Serverをインストールして、その上でDevSta
 # DevStackを取得する
 
 gitをインストール
+
     apt install git
 
 devstack を取得
+
     git clone https://github.com/openstack-dev/devstack.git
 
