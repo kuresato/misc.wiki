@@ -31,3 +31,12 @@ VirtualBoxにUbunutu14.04 Serverをインストールして、その上でDevSta
     
     auto eth2`
     iface eth2 inet dhcp`
+
+# DevStackを取得する
+
+gitをインストール
+    apt install git
+
+devstack を取得
+    git clone https://github.com/openstack-dev/devstack.git
+
