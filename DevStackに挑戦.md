@@ -5,9 +5,9 @@ VirtualBoxにUbunutu14.04 Serverをインストールして、その上でDevSta
 * Host Only ネットワーク#1を作る 172.16.2.0/24
 * Host Only ネットワーク#2を作る 172.16.3.0/24
 * 仮想マシンの
-** NIC1にHost Only ネットワーク#1を割り当てる
-** NIC2にHost Only ネットワーク#2を割り当てる
-** NIC3にNATを割り当てる
+ * NIC1にHost Only ネットワーク#1を割り当てる
+ * NIC2にHost Only ネットワーク#2を割り当てる
+ * NIC3にNATを割り当てる
 
 # Ubuntuのネットワーク
 
