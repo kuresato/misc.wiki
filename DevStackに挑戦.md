@@ -45,4 +45,47 @@ devstack を取得
 Devstack入門を参考にlocal.confファイルを作成する。
 https://github.com/rafiror/openstack/wiki/Devstack%E5%85%A5%E9%96%80
 
+今回作ったlocal.conf
+
+    [[local|localrc]]
+    HOST_IP=10.0.4.15
+    DEST=/opt/stack
+    
+    FIXED_RANGE=172.16.3.0/24
+    NETWORK_GATEWAY=172.16.3.254
+    FLOATING_RANGE=172.16.2.0/24
+    PUBLIC_NETWORK_GATEWAY=172.16.2.254
+    
+    ADMIN_PASSWORD=devstack
+    MYSQL_PASSWORD=devstack
+    RABBIT_PASSWORD=devstack
+    SERVICE_PASSWORD=devstack
+    SERVICE_TOKEN=token
+    
+    disable_service n-net
+    enable_service q-svc
+    enable_service q-agt
+    enable_service q-dhcp
+    enable_service q-l3
+    enable_service q-meta
+    enable_service ceilometer
+    enable_service q-fwaas
+    enable_service q-lbaas
+    
+    LOGFILE=/opt/stack/logs/stack.sh.log
+    LOGDAYS=1
+    SCREEN_LOGDIR=$DEST/logs/screen
+    
+    #NOVA_BRANCH=stable/juno
+    #GLANCE_BRANCH=stable/juno
+    #KEYSTONE_BRANCH=stable/juno
+    #HORIZON_BRANCH=stable/juno
+    #CINDER_BRANCH=stable/juno
+    #NEUTRON_BRANCH=stable/juno
+    #CEILOMETER_BRANCH=stable/juno
+    #HEAT_BRANCH=stable/juno
+    
+    RECLONE=no
+    OFFLINE=False
+    GIT_BASE=https://git.openstack.org
 
