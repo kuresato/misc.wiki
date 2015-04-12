@@ -1,14 +1,16 @@
 VirtualBoxにUbunutu14.04 Serverをインストールして、その上でDevStackに挑戦するメモ
 
-VirtualBoxで以下のようにネットワークを作る
-・Host Only ネットワーク#1を作る 172.16.2.0/24
-・Host Only ネットワーク#2を作る 172.16.3.0/24
-・仮想マシンの
-　　・NIC1にHost Only ネットワーク#1を割り当てる
-　　・NIC2にHost Only ネットワーク#2を割り当てる
-　　・NIC3にNATを割り当てる
+# VirtualBoxで以下のようにネットワークを作る
 
-Ubuntuのネットワーク
+* Host Only ネットワーク#1を作る 172.16.2.0/24
+* Host Only ネットワーク#2を作る 172.16.3.0/24
+* 仮想マシンの
+** NIC1にHost Only ネットワーク#1を割り当てる
+** NIC2にHost Only ネットワーク#2を割り当てる
+** NIC3にNATを割り当てる
+
+# Ubuntuのネットワーク
+
     $ cat /etc/network/interfaces`
     # This file describes the network interfaces available on your system`
     # and how to activate them. For more information, see interfaces(5).`
